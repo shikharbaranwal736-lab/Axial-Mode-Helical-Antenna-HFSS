@@ -29,3 +29,34 @@ This project presents the design and simulation of an axial-mode helical antenna
 ## Author
 Shikhar Baranwal
 B.Tech Electronics and Communication Engineering
+## Antenna Geometry
+
+![Antenna Geometry](antenna_structure.png.png)
+
+## S11
+
+![S11](s11%20plot.png)
+
+## Realized Gain
+
+![Gain](gain%20plot.png)
+
+## Axial Ratio
+
+![Axial Ratio](axial%20ratio.png)
+
+## 3D Radiation Pattern
+
+![3D Gain Plot](3D%20gain%20plot.png)
+
+## VSWR
+
+![VSWR](vswr.png)
+
+## Project Report
+
+[View the complete antenna project report](Helical_Antenna_Report.pdf)
+
+## HFSS Simulation File
+
+[Download HFSS Project](helical%20antenna.aedt)
