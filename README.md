@@ -31,7 +31,7 @@ Shikhar Baranwal
 B.Tech Electronics and Communication Engineering
 ## Antenna Geometry
 
-![Antenna Geometry](antenna_structure.png.png)
+![Antenna Geometry](antenna_structure.png)
 
 ## S11
 
